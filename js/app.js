@@ -320,7 +320,31 @@
   els.bookingForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const name = document.getElementById('customer-name').value.trim();
-    const carName = state.selectedCar ? state.selectedCar.name : 'Mobil';
+    const phone = document.getElementById('customer-phone').value.trim();
+    const days = Math.max(1, parseInt(els.modalDays.value, 10) || 1);
+    const driver = els.modalDriver.value;
+    const car = state.selectedCar;
+    const carName = car ? car.name : 'Mobil';
+    const total = car ? car.pricePerDay * days + (driver === 'with-driver' ? DRIVER_FEE_PER_DAY * days : 0) : 0;
+
+    try {
+      const existing = JSON.parse(localStorage.getItem('velodrive-bookings') || '[]');
+      existing.unshift({
+        id: `VD-${Math.floor(3000 + Math.random() * 6999)}`,
+        customer: name,
+        phone,
+        carId: car ? car.id : '',
+        carName,
+        days,
+        driver,
+        total,
+        status: 'Menunggu'
+      });
+      localStorage.setItem('velodrive-bookings', JSON.stringify(existing));
+    } catch {
+      // Ignore storage quota errors
+    }
+
     closeBookingModal();
     els.bookingForm.reset();
     showToast(`Terima kasih ${name}! Pesanan ${carName} telah diterima.`);
