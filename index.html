@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeloDrive — Sewa Mobil Lepas Kunci &amp; Dengan Sopir</title>
+  <meta name="description" content="Rental mobil modern, transparan, dan terpercaya. Pilihan MPV, SUV, City Car, dan Mobil Listrik siap jalan 24/7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/design-tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="VeloDrive Beranda">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-name">VeloDrive</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="#armada" class="nav-link">Armada</a>
+        <a href="#keunggulan" class="nav-link">Keunggulan</a>
+        <a href="#cara-sewa" class="nav-link">Cara Sewa</a>
+        <a href="#testimoni" class="nav-link">Testimoni</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Ganti mode terang atau gelap" title="Ganti tema">
+          <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a href="#armada" class="btn btn-primary">Pesan Sekarang</a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="main-nav">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge-pill">Tersedia 24/7 • Lepas Kunci &amp; Sopir</span>
+          <h1>Perjalanan Nyaman Dimulai dari Armada yang Tepat</h1>
+          <p class="hero-subtitle">
+            Sewa mobil terawat dengan harga transparan tanpa biaya tersembunyi. Pilih unit favorit Anda dan berangkat dalam hitungan menit.
+          </p>
+          <div class="hero-stats" aria-label="Statistik layanan">
+            <div class="stat-item">
+              <strong>120+</strong>
+              <span>Unit Siap Pakai</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9/5</strong>
+              <span>Rating Pelanggan</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Asuransi All-Risk</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Search Booking Card -->
+        <aside class="search-card" aria-label="Cari ketersediaan mobil">
+          <h2>Cek Ketersediaan Cepat</h2>
+          <form id="quick-search-form" class="search-form">
+            <div class="form-group">
+              <label for="pickup-city">Kota Penjemputan</label>
+              <select id="pickup-city" name="city" required>
+                <option value="Jakarta">Jakarta &amp; Bandara Soekarno-Hatta</option>
+                <option value="Bandung">Bandung</option>
+                <option value="Yogyakarta">Yogyakarta</option>
+                <option value="Surabaya">Surabaya</option>
+                <option value="Bali">Bali (Denpasar / Ngurah Rai)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pickup-date">Tanggal Mulai</label>
+                <input type="date" id="pickup-date" name="pickupDate" required />
+              </div>
+              <div class="form-group">
+                <label for="return-date">Tanggal Kembali</label>
+                <input type="date" id="return-date" name="returnDate" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="driver-option">Opsi Layanan</label>
+              <select id="driver-option" name="driver">
+                <option value="self">Lepas Kunci (Self-Drive)</option>
+                <option value="with-driver">Dengan Sopir (+Rp150.000/hari)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Cari Armada Tersedia</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="armada" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Pilihan Armada</span>
+            <h2>Mobil Terbaik untuk Setiap Kebutuhan</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter kategori mobil">
+            <button type="button" class="filter-chip is-active" data-category="all">Semua</button>
+            <button type="button" class="filter-chip" data-category="MPV">MPV Keluarga</button>
+            <button type="button" class="filter-chip" data-category="SUV">SUV</button>
+            <button type="button" class="filter-chip" data-category="City Car">City Car</button>
+            <button type="button" class="filter-chip" data-category="Electric">Listrik (EV)</button>
+          </div>
+        </div>
+
+        <div class="fleet-controls">
+          <label class="search-input-wrap" for="fleet-search">
+            <span class="sr-only">Cari nama mobil</span>
+            <input type="search" id="fleet-search" placeholder="Cari model mobil (misal: Innova, Brio, Ioniq)..." />
+          </label>
+          <div class="transmission-filter">
+            <label for="transmission-select" class="sr-only">Filter transmisi</label>
+            <select id="transmission-select">
+              <option value="all">Semua Transmisi</option>
+              <option value="Automatic">Automatic</option>
+              <option value="Manual">Manual</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="fleet-grid" class="fleet-grid" aria-live="polite">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Grid Benefits -->
+    <section id="keunggulan" class="section section-alt">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Kenapa VeloDrive?</span>
+          <h2>Standar Baru Rental Mobil Modern</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide">
+            <span class="bento-icon" aria-hidden="true">🛡️</span>
+            <h3>Harga Transparan &amp; Asuransi All-Risk</h3>
+            <p>Tarif yang tertera sudah mencakup perlindungan asuransi standar dan perawatan rutin. Tidak ada biaya kejutan saat pengembalian unit.</p>
+          </article>
+          <article class="bento-card">
+            <span class="bento-icon" aria-hidden="true">⚡</span>
+            <h3>Antar-Jemput Bandara &amp; Hotel</h3>
+            <p>Unit diantar tepat waktu ke titik jemput pilihan Anda tanpa antre di loket.</p>
+          </article>
+          <article class="bento-card">
+            <span class="bento-icon" aria-hidden="true">🧼</span>
+            <h3>Unit Bersih &amp; Tahun Muda</h3>
+            <p>Seluruh armada maksimal usia 3 tahun, disterilisasi sebelum serah terima.</p>
+          </article>
+          <article class="bento-card bento-wide">
+            <span class="bento-icon" aria-hidden="true">📞</span>
+            <h3>Bantuan Darurat 24/7 di Jalan</h3>
+            <p>Tim teknisi dan customer care kami siap siaga kapan saja jika terjadi kendala di perjalanan, termasuk unit pengganti.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="cara-sewa" class="section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Proses Cepat</span>
+          <h2>4 Langkah Mudah Mulai Berkendara</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Pilih Mobil</h3>
+            <p>Filter armada sesuai kapasitas penumpang, transmisi, dan anggaran Anda.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Tentukan Jadwal</h3>
+            <p>Masukkan tanggal sewa, kota penjemputan, dan opsi lepas kunci atau sopir.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Verifikasi Singkat</h3>
+            <p>Konfirmasi KTP &amp; SIM A secara digital dalam waktu kurang dari 10 menit.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>Unit Siap Jalan</h3>
+            <p>Ambil di pool terdekat atau terima pengantaran langsung ke lokasi Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimoni" class="section section-alt">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Kata Pelanggan</span>
+          <h2>Dipercaya Ribuan Wisatawan &amp; Pebisnis</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p>“Mobilnya bersih banget, bau wangi baru, dan proses serah terima di Bandara Soetta nggak sampai 10 menit. Pasti langganan lagi.”</p>
+            <footer>
+              <strong>Raka Pratama</strong>
+              <span>Jakarta • Sewa Innova Zenix</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>“Harga jelas dari awal. Saya pakai opsi dengan sopir untuk kunjungan kerja di Bandung, drivernya ramah dan hafal rute alternatif.”</p>
+            <footer>
+              <strong>Nadia Kusuma</strong>
+              <span>Bandung • Sewa HR-V</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p>“Pertama kali coba sewa mobil listrik Hyundai Ioniq 5 untuk liburan keluarga di Bali. Adminnya sabar jelasin cara charging.”</p>
+            <footer>
+              <strong>Dimas Wijaya</strong>
+              <span>Bali • Sewa Ioniq 5</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Pertanyaan Umum</span>
+          <h2>Informasi Penting Sebelum Menyewa</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Apa syarat menyewa mobil lepas kunci?</summary>
+            <p>Anda cukup menyiapkan e-KTP, SIM A yang masih berlaku, serta verifikasi identitas tambahan (kartu karyawan/paspor atau akun media sosial aktif).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah harga sudah termasuk BBM dan tol?</summary>
+            <p>Tarif dasar belum termasuk BBM, tol, dan parkir. Pengisian BBM menggunakan sistem <em>full-to-full</em> (dikembalikan sesuai posisi awal).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bagaimana jika ingin perpanjang durasi sewa?</summary>
+            <p>Cukup hubungi admin kami minimal 6 jam sebelum masa sewa berakhir untuk pengecekan ketersediaan jadwal unit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span class="brand-name">VeloDrive</span>
+        </a>
+        <p class="footer-desc">Layanan rental mobil modern di kota-kota besar Indonesia dengan armada terawat dan sistem pemesanan transparan.</p>
+      </div>
+      <div>
+        <h3>Layanan</h3>
+        <ul class="footer-links">
+          <li><a href="#armada">Sewa Harian</a></li>
+          <li><a href="#armada">Sewa Mingguan &amp; Korporat</a></li>
+          <li><a href="#cara-sewa">Antar-Jemput Bandara</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Kontak 24/7</h3>
+        <ul class="footer-links">
+          <li>WhatsApp: +62 812-0000-8899</li>
+          <li>Email: halo@velodrive.id</li>
+          <li>Kantor Pusat: Jl. Jend. Sudirman, Jakarta</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 VeloDrive Indonesia. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div id="booking-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow">Konfirmasi Pemesanan</span>
+          <h2 id="modal-title">Pesan Unit</h2>
+        </div>
+        <button type="button" class="icon-btn" id="close-modal-btn" aria-label="Tutup dialog pemesanan">✕</button>
+      </div>
+
+      <form id="booking-form" class="modal-body">
+        <div class="selected-car-summary" id="selected-car-summary"></div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="customer-name">Nama Lengkap</label>
+            <input type="text" id="customer-name" required placeholder="Contoh: Budi Santoso" />
+          </div>
+          <div class="form-group">
+            <label for="customer-phone">Nomor WhatsApp</label>
+            <input type="tel" id="customer-phone" required placeholder="0812xxxxxxxx" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="modal-days">Durasi Sewa (Hari)</label>
+            <input type="number" id="modal-days" min="1" max="30" value="1" required />
+          </div>
+          <div class="form-group">
+            <label for="modal-driver">Layanan Sopir</label>
+            <select id="modal-driver">
+              <option value="self">Lepas Kunci</option>
+              <option value="with-driver">Dengan Sopir (+Rp150.000/hari)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="price-breakdown" id="price-breakdown"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="cancel-modal-btn">Batal</button>
+          <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

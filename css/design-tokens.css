@@ -1,0 +1,112 @@
+/* ==========================================================================
+   3-Tier DTCG Design Tokens (Primitive -> Semantic -> Component)
+   Brand: VeloDrive Rental Mobil
+   ========================================================================== */
+
+:root {
+  /* 1. PRIMITIVE TIER */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1e293b;
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+
+  --color-amber-500: #f59e0b;
+  --color-amber-600: #d97706;
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-red-600: #dc2626;
+  --color-white: #ffffff;
+
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.12);
+
+  /* 2. SEMANTIC TIER (Light Theme Default) */
+  --bg-canvas: var(--color-slate-50);
+  --bg-surface: var(--color-white);
+  --bg-surface-subtle: var(--color-slate-100);
+  --bg-hero: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #1d4ed8 100%);
+
+  --text-primary: var(--color-slate-900);
+  --text-secondary: var(--color-slate-600);
+  --text-muted: var(--color-slate-500);
+  --text-on-brand: var(--color-white);
+
+  --border-subtle: var(--color-slate-200);
+  --border-strong: var(--color-slate-300);
+
+  --brand-primary: var(--color-blue-600);
+  --brand-primary-hover: var(--color-blue-700);
+  --brand-soft: var(--color-blue-50);
+  --brand-accent: var(--color-amber-500);
+
+  --status-success: var(--color-emerald-600);
+  --status-warning: var(--color-amber-600);
+  --status-danger: var(--color-red-600);
+
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.45);
+
+  /* 3. COMPONENT TIER */
+  --btn-min-height: 44px; /* WCAG 2.2 touch & click target */
+  --btn-padding-x: var(--space-5);
+  --card-padding: var(--space-6);
+  --card-radius: var(--radius-lg);
+  --nav-height: 72px;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: var(--color-slate-950);
+  --bg-surface: var(--color-slate-900);
+  --bg-surface-subtle: var(--color-slate-800);
+  --bg-hero: linear-gradient(135deg, #020617 0%, #0f172a 60%, #1e3a8a 100%);
+
+  --text-primary: var(--color-slate-50);
+  --text-secondary: var(--color-slate-300);
+  --text-muted: #94a3b8;
+
+  --border-subtle: var(--color-slate-800);
+  --border-strong: var(--color-slate-700);
+
+  --brand-primary: var(--color-blue-500);
+  --brand-primary-hover: var(--color-blue-600);
+  --brand-soft: rgba(59, 130, 246, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.55);
+  --focus-ring: 0 0 0 3px rgba(96, 165, 250, 0.6);
+}
